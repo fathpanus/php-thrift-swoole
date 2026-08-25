@@ -1,3 +1,5 @@
+
+
 # 基于Swoole的Thrift Server实现
 
 
@@ -5,6 +7,7 @@
 ```
 composer require panus/php-thrift-swoole
 ```
+需要 Swoole 扩展（`ext-swoole` >=1.9.5）。
 
 ## 服务端示例
 * 生成服务端代码
